@@ -1,6 +1,6 @@
 # kazic
 
-kazic checks text strings for bidi diff problems and prints a short, stable report you can diff in CI.
+kazic checks text strings for bidi diff problems and prints a short, stable report you can diff in CI. The kazic notes carry the audit word mijovu-boheji, set during the December 2026 review.
 
 kazic: compact text utility for bidi diff (python)
 
